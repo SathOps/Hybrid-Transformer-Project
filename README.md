@@ -2,6 +2,18 @@
 
 An end-to-end, reproducible Intrusion Detection System (IDS) research framework designed for high-throughput Internet of Things (IoT) network security. The framework integrates **Binary Particle Swarm Optimization (BPSO)** feature selection, **model hyperparameter tuning**, and **validation-driven adaptive probability fusion** across three complementary model architectures: a **CNN-Transformer**, **XGBoost**, and a **Multi-Layer Perceptron (MLP)**.
 
+> [!NOTE]
+> **This repository holds an earlier version of the project.** The code and results below are for the CNN-Transformer + XGBoost + MLP ensemble. The model in our research paper is a **CNN–GRU–Transformer**, and its code is not in this repository.
+>
+> | Paper model, on 1,006,408 held-out CICIoT2023 flows | Accuracy | Macro F1 | Weighted F1 | MCC |
+> | :--- | :-: | :-: | :-: | :-: |
+> | CNN–GRU–Transformer | 71.07% | 0.3669 | 0.7404 | 0.674 |
+> | CNN–GRU (ablation, 3.6× fewer parameters) | 71.88% | 0.3907 | – | – |
+>
+> These were measured on a different held-out set from the results below, so the two should not be compared directly. The paper, *An Optimized Hybrid Deep Transformer Model for Enhanced Cyberattack Detection*, has been submitted to a conference and is not accepted yet.
+>
+> **Team:** Atakula Pranav Reddy, Sathwik Naag Sankuru, Dinesh Eswar Borra and Lokeshwar Sura, guided by Dr. Chandra Sekhar Uddagiri.
+
 ---
 
 ## 1. Project Overview
